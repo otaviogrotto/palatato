@@ -5,7 +5,7 @@
     --cor-primaria:        #3d7a4f;   
     --cor-primaria-escura: #2b5737;   
     --cor-primaria-clara:  #e8f5ec;   
-    --cor-secundaria:      #c8763a;   
+    --cor-secundaria:      #a65822;   
     --cor-secundaria-clara:#fdf0e6;   
     --cor-texto:           #1e1e1e;   
     --cor-texto-suave:     #555555;   
@@ -104,11 +104,6 @@ ul {
     display: flex;
     align-items: center;
     gap: var(--espaco-sm);
-}
-
-.logo-icone {
-    font-size: 1.6rem;
-    line-height: 1;
 }
 
 .logo-nome {

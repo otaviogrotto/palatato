@@ -19,38 +19,36 @@ A paleta foi pensada para transmitir confiança, saúde e naturalidade — valor
 | Nome              | Hex       | Papel                                              |
 |-------------------|-----------|----------------------------------------------------|
 | Verde musgo       | `#3d7a4f` | Cor primária — identidade visual principal         |
-| Verde escuro      | `#2b5737` | Hover, contrastes e elementos de ênfase            |
+| Verde escuro      | `#2b5737` | Hover, contrastes, cabeçalho de destaque e rodapé  |
 | Verde suave       | `#e8f5ec` | Fundo de seções de destaque e cartões              |
-| Terracota         | `#c8763a` | Cor secundária — badges, alertas e ODS             |
+| Terracota escuro  | `#a65822` | Cor secundária — badges da ODS 3 e avisos          |
 | Terracota suave   | `#fdf0e6` | Fundo de avisos e blocos de atenção                |
 | Off-white         | `#f9f7f4` | Fundo geral da página                              |
+| Branco            | `#ffffff` | Superfície de cartões, formulários e texto em destaque |
+| Preto suave       | `#1e1e1e` | Texto principal                                    |
 | Cinza médio       | `#555555` | Texto secundário e rótulos de formulário           |
 | Borda suave       | `#ddd5cc` | Bordas de cartões e separadores                    |
 
 ### Justificativa
 
-O **verde musgo** (`#3d7a4f`) foi escolhido como cor principal por sua associação cultural imediata com natureza, saúde e frescor — elementos coerentes com uma ferramenta de orientação alimentar. É uma tonalidade com saturação controlada, o que evita o cansaço visual em sessões mais longas de uso.
+O **verde musgo** (`#3d7a4f`) foi escolhido como cor principal por sua associação cultural imediata com natureza, saúde e frescor — elementos coerentes com uma ferramenta de orientação alimentar. É uma tonalidade com saturação controlada, o que evita o cansaço visual em sessões de leitura e preenchimento de dados.
 
-O **terracota** (`#c8763a`) entra como cor de apoio para criar contraste quente: enquanto o verde remete ao vegetal e ao saudável, o terracota evoca o grão, a terra e o alimento natural. Juntos, formam uma identidade visual que foge do estereótipo clínico do branco-azul e aproxima o projeto de um tom mais acolhedor.
+O **terracota escuro** (`#a65822`) entra como cor de apoio para criar contraste quente: enquanto o verde remete ao vegetal e ao saudável, o terracota evoca o grão, a terra e o alimento natural. Juntos, formam uma identidade visual que foge do estereótipo clínico e frio do branco-azul, tornando o ambiente mais acolhedor.
 
-O fundo **off-white** (`#f9f7f4`) substitui o branco puro para reduzir a fadiga visual em telas, mantendo luminosidade sem o excesso de brilho.
+Em relação ao **público-alvo** — pessoas de diferentes faixas etárias que buscam orientação nutricional básica, gratuita e acessível, muitas vezes sem familiaridade com termos técnicos de saúde —, a paleta foi pensada para transmitir **clareza, confiança e acessibilidade**. O fundo **off-white** (`#f9f7f4`) substitui o branco puro para reduzir a fadiga visual em telas, mantendo luminosidade sem o excesso de brilho e facilitando a leitura em dispositivos móveis ou desktops.
 
-Do ponto de vista de **legibilidade e contraste**, a combinação de texto escuro (`#1e1e1e`) sobre fundo claro (`#f9f7f4`, `#e8f5ec` ou `#ffffff`) garante razões de contraste acima de 7:1, em conformidade com o nível AAA das diretrizes WCAG. O verde escuro sobre branco também supera a razão mínima AA (4,5:1) em todos os contextos de uso.
+Do ponto de vista de **legibilidade e contraste**, a combinação de texto escuro (`#1e1e1e`) sobre fundos claros (`#f9f7f4`, `#e8f5ec` ou `#ffffff`) garante razões de contraste acima de 14:1, em conformidade com o nível AAA das diretrizes WCAG. O verde escuro (`#2b5737`) e o verde musgo (`#3d7a4f`) sobre branco atingem 8,33:1 e 5,13:1, respectivamente, e o texto branco (`#ffffff`) sobre o terracota escuro (`#a65822`) nos badges da ODS 3 atinge 5,20:1 — superando a razão mínima AA (4,5:1) em todos os contextos de uso.
 
 ## 🚀 Tecnologias Utilizadas
 - **HTML5:** Estruturação semântica das páginas.
 - **CSS3:** Estilização, layout em Flexbox/Grid e responsividade.
-- **JavaScript:** Lógica de cálculo matemático, manipulação do DOM e interatividade.
 
 ## 📂 Estrutura do Projeto
 ```
 palatato/
 ├── assets/
-│   ├── css/
-│   │   └── style.css         # Estilos globais e de componentes
-│   ├── js/
-│   │   └── script.js         # Lógica de cálculo e manipulação de tela
-│   └── img/                  # Logotipos, ícones e imagens dos pratos
+│   └── css/
+│       └── style.css         # Estilos globais e de componentes
 ├── index.html                # Página inicial com a calculadora
 ├── resultados.html           # Tela de exibição dos cálculos e dietas
 └── sobre.html                # Informações sobre o projeto e a ODS 3
